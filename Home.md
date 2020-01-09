@@ -1,21 +1,22 @@
 ## 👋🏼 Hello! 
 
-We're Team Budget Party! Our team includes developers, designers, a publisher, a curriculum writer and educators from [Open Austin](https://www.open-austin.org/), the [Austin Monitor](https://www.austinmonitor.com/), and Austin ISD.
+We're Team PeopleBudget! 
 
-We are interested in the health of our civic fabric and we are excited about the potential for youth inclusion in the decision making process of local government.
+We are interested in building a **Participatory** and **Predictive** Budget for the City of Miami.
 
 Thanks for coming here to learn more!
 
 ## Project Description
 
-Budget Party was built to help people understand and augment a city budget for Austin. It is an interactive app that is best used in context of a "Budget Party" event. 
+PeopleBudge was inspired by Austin Budget Party which was built to help people understand and augment a city budget for Austin. We will be building a web application for Miami that can educate and inform people about their budget.  
 
-Historically, Budget party events have 4 parts:
+The requirements given for PeopleBudget have 4 parts:
 
-* **A budget Overview.** A quick presentation is given to people that primes them on the city budget, specifically the parts that citizens can influence.  
-* **Budget Party App Use.** People get into small teams with neighbors to go through the app and allocate funds to different departments. 
-* **Judging** A selection of people with real city budgeting experience judge the submitted budgets and choose a winner based on the night’s criteria. 
-* **Panel Discussion** Once judging is done there is an open discussion on budgeting based on the submitted budgets, feasibility, and real world budgeting experience from the panelist/judges. 
+**Participatory**
+* **Budget Overview** A quick presentation of the City Budget, specifically the parts that citizens can influence.  
+* **Budget Party** People get into small teams with neighbors to go through the app and allocate funds to different departments.
+
+**Predictive** 
 
 
 
@@ -38,7 +39,7 @@ This project has received contributions from some wonderful volunteers. We would
 - Report a bug or request a feature by [opening a new issue](https://github.com/open-austin/budgetparty/issues/new).
 - [Review open issues](https://github.com/open-austin/budgetparty/issues) and leave a comment if you'd like to help or if you need more information.
 
-For more information on how to get invovled check out [CONTRIBUTING.md](/CONTRIBUTING.md).
+For more information on how to get involved check out [CONTRIBUTING.md](/CONTRIBUTING.md).
 
 Also view our [list of contributors](https://github.com/open-austin/budgetparty/wiki/Contributors-&-Contributing).
 
