@@ -34,6 +34,8 @@ We are kicking off this project on January 13th.
 
 ## Dev Getting started based on Austin Budget Party
 
+[See Code Repository.](https://github.com/open-austin/budgetparty#project-description)
+
 This project has a dependency on Node and npm. Make sure they are installed on your machine by running the following commands:
 `node -v`
 `npm -v`
