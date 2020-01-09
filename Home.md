@@ -10,7 +10,7 @@ Thanks for coming here to learn more!
 
 PeopleBudge was inspired by Austin Budget Party which was built to help people understand and augment a city budget for Austin. We will be building a web application for Miami that can educate and inform people about their budget.  
 
-The requirements given for PeopleBudget have 4 parts:
+The requirements given for PeopleBudget have 2 core phases:
 
 **Participatory**
 * **Budget Overview** A quick presentation of the City Budget, specifically the parts that citizens can influence.  
