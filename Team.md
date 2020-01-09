@@ -1,11 +1,18 @@
-# Agile Scrum Roles (Responsisblities)
+# Agile Scrum Roles (Responsibilities)
 
 
 ## Overview
 
-1. Scrum Master
+1. Scrum Master = Professor David Freer
 1. Development Team
-1. Product Owner
+1. Product Owner = Gregory Johnson
+
+## Development Team | Open Roles
+1. Developer Lead
+2. Front-End Developer
+3. Back-End Developer
+4. QA Tester
+5. User Researcher/Designer
 
 ## Scrum Master 
 * Transparency - To effectively inspect and adapt it is important that the right people can see what is going on. But this is actually much harder than it looks. The scrum master is tasked with ensuring that the scrum team works in a transparent way. Examples include creating story maps and updating confluence pages with the retrospective ideas.
