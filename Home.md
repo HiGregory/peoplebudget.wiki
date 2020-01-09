@@ -18,35 +18,23 @@ The requirements given for PeopleBudget have 4 parts:
 
 **Predictive** 
 
-
-
-Read about the [history of Budget Party](https://github.com/open-austin/budgetparty/wiki/Project-History) which includes information on the inception of the project and our Mozilla Grant funding. 
-
-
+This will be announced later.
 
 
 
 
 ## What's Next
-The Budget Party team is currently on pause. Budget season in Austin is over for 2017 but we are working to evaluate how best to move forward with the project to be ready for the 2018 budget season. 
 
-**Got an idea?** [Reach out to the team!](https://victoria283.typeform.com/to/K5Ppy1) Community feedback is valuable in helping us evaluate our next steps. How can we make Budget Party more valuable for you? 
+We are kicking off this project on January 13th.
 
 ### Contributing
 
-This project has received contributions from some wonderful volunteers. We would love to add your name to the list below. Over the course of this project, we have opportunities to help with design, development, QA & testing, writing, and more. To contribute, you can:
+- Report a bug or request a feature by opening a new issue.
+- Leave a comment if you'd like to help or if you need more information.
 
-- Report a bug or request a feature by [opening a new issue](https://github.com/open-austin/budgetparty/issues/new).
-- [Review open issues](https://github.com/open-austin/budgetparty/issues) and leave a comment if you'd like to help or if you need more information.
+## Dev Getting started based on Austin Budget Party
 
-For more information on how to get involved check out [CONTRIBUTING.md](/CONTRIBUTING.md).
-
-Also view our [list of contributors](https://github.com/open-austin/budgetparty/wiki/Contributors-&-Contributing).
-
-
-## Dev Getting started 
-
-This project has a dependency on Node and npm. Make sure they are install on your machine by running the following commands:
+This project has a dependency on Node and npm. Make sure they are installed on your machine by running the following commands:
 `node -v`
 `npm -v`
 
