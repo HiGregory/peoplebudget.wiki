@@ -8,14 +8,14 @@
 1. Product Owner = Gregory Johnson
 
 ## Development Team | Open Roles
-1. Developer Lead
-2. Front-End Developer
-3. Back-End Developer
+1. Developer Lead = Earl Cameron
+2. Full Stack Developer = Osmany Pujol
+3. Front-End Developer = Jeff
 4. QA Tester
-5. User Researcher/Designer
+5. User Experience Designer
 
 ## Scrum Master 
-* Transparency - To effectively inspect and adapt it is important that the right people can see what is going on. But this is actually much harder than it looks. The scrum master is tasked with ensuring that the scrum team works in a transparent way. Examples include creating story maps and updating confluence pages with the retrospective ideas.
+* Transparency - To effectively inspect and adapt it is important that the right people can see what is going on. But this is actually much harder than it looks. The scrum master is tasked with ensuring that the scrum team works in a transparent way. Examples include creating story maps and updating confluence pages with retrospective ideas.
 * Empiricism - A fundamental for scrum and agile approaches the idea that the best way of planning is to do work and learn from it. Empirical process is not easy and requires the scrum master to coach the scrum team on breaking down work, describing clear outcomes and reviewing those outcomes.
 * Self Organization - Telling a development team they can self organize does mean that the team will self organize. In fact self organization comes over time and requires help and support. The scrum master will encourage team members to step outside their comfort zone and try different things and use practices such as ‘delegation poker’ to expose and challenge predefined ideas about role boundaries and responsibilities.
 * Values - Scrum defines 5 values of courage, focus, commitment, respect, and openness not because they are nice to have, but because they create an environment of physiological safety and trust. This environment is necessary for agility to thrive. Following the values is the responsibility of everyone in the scrum team, but the scrum master takes an active role in encouraging and reminding everyone of the importance of those values.
