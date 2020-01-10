@@ -3,9 +3,9 @@
 
 ## Overview
 
-1. Scrum Master = Professor David Freer
-1. Development Team
-1. Product Owner = Gregory Johnson
+* 1. Scrum Master = Professor David Freer
+* 1. Development Team
+* 1. Product Owner = Gregory Johnson
 
 ## Development Team | Open Roles
 1. Developer Lead = Earl Cameron
@@ -13,6 +13,7 @@
 3. Front-End Developer = Jeff
 4. QA Tester
 5. User Experience Designer
+6. User Researcher
 
 ## Scrum Master 
 * Transparency - To effectively inspect and adapt it is important that the right people can see what is going on. But this is actually much harder than it looks. The scrum master is tasked with ensuring that the scrum team works in a transparent way. Examples include creating story maps and updating confluence pages with retrospective ideas.
