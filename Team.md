@@ -3,9 +3,9 @@
 
 ## Overview
 
-* 1. Scrum Master = Professor David Freer
-* 1. Development Team
-* 1. Product Owner = Gregory Johnson
+1. Scrum Master = Professor David Freer
+1. Development Team
+1. Product Owner = Gregory Johnson
 
 ## Development Team | Open Roles
 1. Developer Lead = Earl Cameron
