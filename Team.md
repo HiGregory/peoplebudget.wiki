@@ -14,6 +14,7 @@
 4. QA Tester = Alex Mendez
 5. User Experience Designer = Miguel Amaro
 6. Product Designer = Anthony Ruiz
+7. TBD = Sasha Feliu
 
 ## Scrum Master 
 * Transparency - To effectively inspect and adapt it is important that the right people can see what is going on. But this is actually much harder than it looks. The scrum master is tasked with ensuring that the scrum team works in a transparent way. Examples include creating story maps and updating confluence pages with retrospective ideas.
